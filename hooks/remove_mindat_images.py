@@ -6,11 +6,11 @@ import re
 
 
 _MINDAT_IMAGE = re.compile(
-    r'<img\\b(?=[^>]*\\bsrc\\s*=\\s*["\\'](?:https?:)?//(?:www\\.)?mindat\\.org/)[^>]*>',
+    r"""<img\b(?=[^>]*\bsrc\s*=\s*['"](?:https?:)?//(?:www\.)?mindat\.org/)[^>]*>""",
     re.IGNORECASE | re.DOTALL,
 )
 _MINDAT_LINK = re.compile(
-    r'(?P<open><a\\b(?=[^>]*\\bhref\\s*=\\s*["\\']https?://(?:www\\.)?mindat\\.org/)[^>]*>)'
+    r"""(?P<open><a\b(?=[^>]*\bhref\s*=\s*['"]https?://(?:www\.)?mindat\.org/)[^>]*>)"""
     r'(?P<body>.*?)'
     r'(?P<close></a>)',
     re.IGNORECASE | re.DOTALL,
