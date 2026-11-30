@@ -32,6 +32,7 @@ hooks:
   - hooks/site_assets.py
   - hooks/mineral_contributions.py
   - hooks/mineral_abbreviations.py
+  - hooks/remove_mindat_images.py
 
 extra:
   mineral_abbreviations:
