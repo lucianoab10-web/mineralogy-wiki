@@ -5,18 +5,18 @@ from __future__ import annotations
 import re
 
 
-_IMAGE_TAG = re.compile(r"<img\\b[^>]*>", re.IGNORECASE | re.DOTALL)
+_IMAGE_TAG = re.compile(r"<img\b[^>]*>", re.IGNORECASE | re.DOTALL)
 _MINDAT_IMAGE = re.compile(
-    r"""<img\\b(?=[^>]*\\bsrc\\s*=\\s*['"](?:https?:)?//(?:www\\.)?mindat\\.org/)[^>]*>""",
+    r"""<img\b(?=[^>]*\bsrc\s*=\s*['"](?:https?:)?//(?:www\.)?mindat\.org/)[^>]*>""",
     re.IGNORECASE | re.DOTALL,
 )
 _MINDAT_LINK = re.compile(
-    r"""(?P<open><a\\b(?=[^>]*\\bhref\\s*=\\s*['"]https?://(?:www\\.)?mindat\\.org/)[^>]*>)"""
+    r"""(?P<open><a\b(?=[^>]*\bhref\s*=\s*['"]https?://(?:www\.)?mindat\.org/)[^>]*>)"""
     r"(?P<body>.*?)"
-    r"(?P<close></a\\s*>)",
+    r"(?P<close></a\s*>)",
     re.IGNORECASE | re.DOTALL,
 )
-_TABLE_ROW = re.compile(r"<tr\\b[^>]*>.*?</tr\\s*>", re.IGNORECASE | re.DOTALL)
+_TABLE_ROW = re.compile(r"<tr\b[^>]*>.*?</tr\s*>", re.IGNORECASE | re.DOTALL)
 
 
 def _replace_image_link(match: re.Match[str]) -> str:
