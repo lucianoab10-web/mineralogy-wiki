@@ -1,0 +1,7 @@
+---
+tags:
+---
+
+![Pasted image 20261130181401.png](imagenes/Pasted%20image%2020261130181401.png)
+
+Shape Se refiere a todos los aspectos de la morfología externa de las partículas, incluidos la forma, la redondez y la textura superficial. La forma hace referencia a la morfología o configuración general y global de las partículas. La mayoría de las medidas de forma consideran la forma tridimensional de los granos. La redondez es una medida de la agudeza de las esquinas de un grano, y comúnmente se mide solo en dos dimensiones. La textura superficial se refiere a los rasgos de microrrelieve, como arañazos y hoyos, que aparecen en las superficies de las partículas clásticas, particularmente en aquellas que han sufrido transporte. Los cambios en la forma o la redondez provocados por la abrasión durante el transporte de sedimentos o por la disolución o cementación durante la diagénesis pueden afectar a la textura superficial al crear nuevas superficies de grano. Así, los tres aspectos de la forma pueden considerarse como una jerarquía, en la que la forma es una propiedad de primer orden, la redondez una propiedad de segundo orden superpuesta a la forma, y la textura superficial una propiedad de tercer orden superpuesta tanto a las esquinas del grano como a las superficies entre dichas esquinas (Barrett, 1980; Fig. 2.8).

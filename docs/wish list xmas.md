@@ -1,0 +1,27 @@
+---
+tags:
+---
+- [ ] pesas de tobillo
+	- [ ] https://www.decathlon.cl/p/lastres-tobillos-munecas-ajustables-0-5-2-kg/367523/c71m8949291
+	- [ ] https://www.decathlon.cl/p/lastres-fitness-tobillos-munecas-2x1-kg/352450/c382c108m8859134
+- [ ] pelota de futbol
+	- [ ] https://www.decathlon.cl/p/balon-entrenamiento-adidas-uefa-champions-league/393499/m9066342
+- [ ] cinturon patagonia
+	- [ ] https://cl.patagonia.com/products/59194-cinturon-unisex-tech-web-belt?_pos=2&_psq=cinturon&_psid=8e39ca146&_ss=e&breadcrumb_search=cinturon
+	- [ ] https://cl.patagonia.com/products/59179-cinturon-unisex-friction?_pos=1&_psq=cinturon&_psid=8e39ca146&_ss=e&breadcrumb_search=cinturon
+- [ ] mosquetón
+- [ ] toalla microfibra
+	- [ ] https://www.decathlon.cl/p/toalla-microfibra-verde-talla-xl-110-x-175cm/158653/c273c192m8575277
+- [ ] polera deportiva negra
+- [ ] limpiador de lengua cobre
+	- [ ] https://www.mercadolibre.cl/limpiador-de-lengua-cobre-puro-universo-en-linea-higiene-bucal-anti-mal-aliento/p/MLC29675611#reco_item_pos=1&reco_backend=item_decorator&reco_backend_type=function&reco_client=home_items-decorator-legacy&reco_id=84698d0b-36d1-46e6-9b2b-5a52385e4349&reco_model=&c_id=/home/second-best-navigation-trend-recommendations/element&c_uid=6392dd1b-0995-4c9b-8df1-437fec53038f&da_id=second_best_navigation_trend&da_position=1&id_origin=/home/dynamic_access&da_sort_algorithm=ranker
+- [ ] correa smartband
+	- [ ] https://www.mercadolibre.cl/correa-para-xiaomi-mi-band-8-9-10-color-negro-accesorios-ultimate/p/MLC62203614#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=52874c03-ce34-4b8e-a767-0285cc67e0ee&overlay_label_capability=not_apply&wid=MLC4461432134&sid=search
+- [ ] zapatos de futbol
+- [ ] botella nalgene 1l
+	- https://www.andesgear.cl/botella-32oz-wide-mouth-sustain-slate-blue-32-oz-1000-ml-n32ozwm-om4583
+- [ ] dripper v60 neo 4 tazas
+	- [ ] https://www.mercadolibre.cl/gotero-de-cafe-hario-v60-neo-1-4-tazas-negro/p/MLC2097169659
+- [ ] Patagonia Men's Re-Tool Air Snap-T® Pullover (aun no llega a chile)
+- [ ] Bolsa de viaje Colgante Sea to Summit Ultra-Sil
+	- [ ] https://www.outchilestore.com/neceser-colgante-sea-to-summit-ultra-sil?variant_id=108178047

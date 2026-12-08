@@ -4,7 +4,7 @@ title: "Copias en Google Drive"
 
 # Copias de las notas publicadas en Google Drive
 
-Esta lista contiene únicamente notas que también están publicadas en Mineralogy Wiki.
+Esta lista contiene Ãºnicamente notas que tambiÃ©n estÃ¡n publicadas en Mineralogy Wiki.
 
 | Nota publicada | Copia en Drive |
 |---|---|
@@ -132,6 +132,7 @@ Esta lista contiene únicamente notas que también están publicadas en Mineralo
 | [Estaurolita.md](Estaurolita.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1XU-MJVyUw6-hY7AfgOhgW0gEqXOLl1U1/view) |
 | [Estereografía.md](Estereograf%C3%ADa.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1j0oMFVU6QmPkCkf3rU7usXhdFazHwxT6/view) |
 | [Estilolitos.md](Estilolitos.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1mwBGewGlaCOWavPnaD0Z980SanmDABZA/view) |
+| [Estimación de la redondez de particulas sedimentarias.md](Estimaci%C3%B3n%20de%20la%20redondez%20de%20particulas%20sedimentarias.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1TNjoxcHPzDCryW_Hm9JJqbCoudERQUTw/view) |
 | [Estromatolitos.md](Estromatolitos.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1TxyCbz5w4-JsYAIlPI2YP91-hyxrIseg/view) |
 | [Estructura vs Fabrica.md](Estructura%20vs%20Fabrica.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1Ds0696ebGdEGub8FoRFJRqp32Td4PItM/view) |
 | [Eventos Heinrich.md](Eventos%20Heinrich.md) | [Abrir copia en Drive](https://drive.google.com/file/d/13aO0kSgXh3xJ27rmME8FCm93EIc7oa2u/view) |
@@ -161,6 +162,7 @@ Esta lista contiene únicamente notas que también están publicadas en Mineralo
 | [Global Stratotype Section and Point.md](Global%20Stratotype%20Section%20and%20Point.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1rwpCtABmYWPNMA5NzP6awBstN1SYMXeb/view) |
 | [Goethita.md](Goethita.md) | [Abrir copia en Drive](https://drive.google.com/file/d/19GRYk6gyCG2URmPYInoFy40XjS923dWy/view) |
 | [Grafito.md](Grafito.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1bgjKTnYcyDAOynWHkJ0NK29KqMzz4vGI/view) |
+| [Grain contacts.md](Grain%20contacts.md) | [Abrir copia en Drive](https://drive.google.com/file/d/17FGKtL9U23MfM831ufcim8bYyMTj9Wmh/view) |
 | [Granate.md](Granate.md) | [Abrir copia en Drive](https://drive.google.com/file/d/12sto7MQ2LmxvDByyocdz5lwrX_EkG4KC/view) |
 | [Grandes Provincias Igneas -- LIP.md](Grandes%20Provincias%20Igneas%20--%20LIP.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1Fb9sfkzFWy4m6CcucJrAYAe53X-2mLR-/view) |
 | [Grandes Provincias Igneas.md](Grandes%20Provincias%20Igneas.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1wbVZntIRIylKd0QFtQmHTtVra6AuzNg8/view) |
@@ -182,6 +184,7 @@ Esta lista contiene únicamente notas que también están publicadas en Mineralo
 | [IOCG (Iron Oxide Copper Gold).md](IOCG%20(Iron%20Oxide%20Copper%20Gold).md) | [Abrir copia en Drive](https://drive.google.com/file/d/1Bjkf2fis9lrDR7x5Lz4_Fpapbo1cgS9C/view) |
 | [Jarosita.md](Jarosita.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1i9JHYz2YaHjbprTTx7y5nwdYa77KFQLu/view) |
 | [Kyonita-Distena-Cianita.md](Kyonita-Distena-Cianita.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1KMgttaCuB81fdCPv1FCnFIxVPgQCs_cy/view) |
+| [La relación entre forma, redondez y textura.md](La%20relaci%C3%B3n%20entre%20forma%2C%20redondez%20y%20textura.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1l-RJuAFelxxAZNlUVGbYq1s7BsfcNZ2S/view) |
 | [Lamprófidos.md](Lampr%C3%B3fidos.md) | [Abrir copia en Drive](https://drive.google.com/file/d/10zQ2fy32sHfpVEsJLrOOSQ9Wz1QkQ7yd/view) |
 | [Lava.md](Lava.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1--XqWnzIb5Th4R6z7x7X1vojMzDMoE_8/view) |
 | [Limonita.md](Limonita.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1Fz7JAwvI90IiUYJpwEx7JTQB1E0mizeb/view) |
@@ -191,6 +194,7 @@ Esta lista contiene únicamente notas que también están publicadas en Mineralo
 | [Los más grandes cinturones montañosos.md](Los%20m%C3%A1s%20grandes%20cinturones%20monta%C3%B1osos.md) | [Abrir copia en Drive](https://drive.google.com/file/d/15qOihRXu0AQU3-AvxH1JK6YSXDGD_VtR/view) |
 | [Lutita.md](Lutita.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1TheExdbLqHG_KuUH8h4d41fk14vuh4TM/view) |
 | [Maclas.md](Maclas.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1DO6-_JL5G00f4Cy06Id21HTzKqhD2KGA/view) |
+| [Madurez textural clasificación de Folk.md](Madurez%20textural%20clasificaci%C3%B3n%20de%20Folk.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1hG5QmsjR_d_h1hHmiOaaZx5DcDKISpXu/view) |
 | [Magma.md](Magma.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1EnwGEZxCWB92u5O3WUDr7rpP4di-4dc6/view) |
 | [Magnetita.md](Magnetita.md) | [Abrir copia en Drive](https://drive.google.com/file/d/15pWGOSvFS0r2vbjcNu_EhRyA5xR3kMsG/view) |
 | [Malaquita.md](Malaquita.md) | [Abrir copia en Drive](https://drive.google.com/file/d/17rcobHrKMyxNbQiBtapeOhGyAd19eFpI/view) |
@@ -206,6 +210,7 @@ Esta lista contiene únicamente notas que también están publicadas en Mineralo
 | [Método de los mínimos cuadrados.md](M%C3%A9todo%20de%20los%20m%C3%ADnimos%20cuadrados.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1aF2IlsX_mw8_pPCuW96HlgH1AH7F9rzv/view) |
 | [Microclina.md](Microclina.md) | [Abrir copia en Drive](https://drive.google.com/file/d/17-rveBH7lYDMhx6l8im97s4j0CU-8HrO/view) |
 | [Mind Map mineralogía.md](Mind%20Map%20mineralog%C3%ADa.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1cQKfiRLLSjxHIP1h6Gz6UP9m9245YTJs/view) |
+| [minerales_comunes_y_fragmentos_de_roca.md](minerales_comunes_y_fragmentos_de_roca.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1BTzO_7uC4tfV-xOeQ3ezBj35bTYV1MWB/view) |
 | [Mineralogía descriptiva.md](Mineralog%C3%ADa%20descriptiva.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1PJu3v_HA7gSY4X05vOEDzYNTLaCkAwoN/view) |
 | [Mineralogía determinativa.md](Mineralog%C3%ADa%20determinativa.md) | [Abrir copia en Drive](https://drive.google.com/file/d/15ZBRok0s6-eGNBgrzZUlmaQjlRsPdZ6R/view) |
 | [Mineralogía.md](Mineralog%C3%ADa.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1jK1Ovqwi_RtEuuHo-d74n-_3ew8Ksecx/view) |
@@ -260,6 +265,7 @@ Esta lista contiene únicamente notas que también están publicadas en Mineralo
 | [Porfiroblastos.md](Porfiroblastos.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1FjjFZbeFr-XHhHyBwxV8WO8BGTQqofbj/view) |
 | [precipitación química.md](precipitaci%C3%B3n%20qu%C3%ADmica.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1YSdWzwR4XJTLupQG8JRxMKn1eRlfFItJ/view) |
 | [Propiedades de un cristal.md](Propiedades%20de%20un%20cristal.md) | [Abrir copia en Drive](https://drive.google.com/file/d/17xpMvzvXtXgmMDiw_5dmI0_f2TyuDBPN/view) |
+| [propiedades-magmas-composicion.md](propiedades-magmas-composicion.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1QqTPNy8VcrTuwhkowAW-AgQ2vOSypdnt/view) |
 | [Radiación Biótica Ordovícica.md](Radiaci%C3%B3n%20Bi%C3%B3tica%20Ordov%C3%ADcica.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1HQGH1EQ6EY9iYhaRb_jS9nO7HICpp51l/view) |
 | [Realimentación climática.md](Realimentaci%C3%B3n%20clim%C3%A1tica.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1No-VydTOLW-UE0JuilUVVuL3ZPat9kgH/view) |
 | [Red rómbica general.md](Red%20r%C3%B3mbica%20general.md) | [Abrir copia en Drive](https://drive.google.com/file/d/16aWjK9kQHwfZvC1bYtLpbSmLDUG7bgje/view) |
@@ -301,6 +307,7 @@ Esta lista contiene únicamente notas que también están publicadas en Mineralo
 | [texturas no foliadas.md](texturas%20no%20foliadas.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1y7CLbujG725Znf0u-ig1EW4JOwnn9TuK/view) |
 | [Tipico.md](Tipico.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1vp0P72NdTck_h8ZvQZSd2OP9UTlyc0Ob/view) |
 | [Tipos de contacto entre granos en sección delgada.md](Tipos%20de%20contacto%20entre%20granos%20en%20secci%C3%B3n%20delgada.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1aWumS7IWQhETAVG8sjkVu18FKddudnuL/view) |
+| [Tipos de rocas sedimentarias.md](Tipos%20de%20rocas%20sedimentarias.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1GG7M02KIdlQGH7b5xSYr6QHAc56RF2lE/view) |
 | [Tipos de subducción.md](Tipos%20de%20subducci%C3%B3n.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1imaOB-RHFrldFkMuDeNV7KrEYGN0_0uL/view) |
 | [tipos-de-fosilizacion.md](tipos-de-fosilizacion.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1crtN_wLFj313RuDsk9hTp5cOYjADCaer/view) |
 | [Titanita.md](Titanita.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1LE-4IPf2AAEUCJXYF5WXoNMEvvZRkJxu/view) |
@@ -315,6 +322,7 @@ Esta lista contiene únicamente notas que también están publicadas en Mineralo
 | [Untitled 1-4.md](Untitled%201-4.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1fuRQX2-jcG1Roqo1M9sB0qbjHyznQ9Fv/view) |
 | [Untitled 1-5.md](Untitled%201-5.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1Xh0V4LN6pZuKlwnxV3mq7duAEzn8S7qA/view) |
 | [Untitled 1-6.md](Untitled%201-6.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1F4l-qkK2Bi-BmZdUcc95N8LFMAtoWpMF/view) |
+| [Untitled 1-7.md](Untitled%201-7.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1LkBhH3kTexOeSCOoAjxtrAQ1dmkcHOV2/view) |
 | [Untitled.md](Untitled.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1qKiY5iwUIwFWBf_bwrp3h34-fmgQvETm/view) |
 | [Untitled-2.md](Untitled-2.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1_qt07eL_AuQgAWSmd5ttKwhegvy1PWLm/view) |
 | [Untitled-3.md](Untitled-3.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1tFt5kNE3ukipnTVCHjeB7b98a56P4klj/view) |
@@ -328,6 +336,7 @@ Esta lista contiene únicamente notas que también están publicadas en Mineralo
 | [Variación Presión-Profundidad.md](Variaci%C3%B3n%20Presi%C3%B3n-Profundidad.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1On4DsfKX4CBFfp4ERtipR680F740aGDk/view) |
 | [Varios ambientes transicionales.md](Varios%20ambientes%20transicionales.md) | [Abrir copia en Drive](https://drive.google.com/file/d/19WjGxCuEFfaWKzCqbXhGCOQnxNKbz5b_/view) |
 | [Vesuvianita.md](Vesuvianita.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1uM3ZBUFdD5vLCJ8bWFkQbD9SSLFMCg4M/view) |
+| [wish list xmas.md](wish%20list%20xmas.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1D8iZlfdpUw-SK5sEMVZslyE8QIGICJnc/view) |
 | [Wollastonita.md](Wollastonita.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1UoeX6H6_8dWSNieiBYrLdVinkvk6JYF7/view) |
 | [Yacimientos epitermales.md](Yacimientos%20epitermales.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1I7e-hc1teBxKG9cR5Hd2H56bNS6L28a8/view) |
 | [Yacimientos hidrotermales.md](Yacimientos%20hidrotermales.md) | [Abrir copia en Drive](https://drive.google.com/file/d/1Nx2z88knJzU7R4Vo791szAfCRjP_BnxM/view) |
